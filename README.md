@@ -69,3 +69,7 @@ Alternatively, open the script in Thonny and press **Run**.
 - **Unrealistic readings:** DHT11 readings can vary; place the sensor away from direct sunlight and heat sources.
 - **GPIO 4 is unavailable:** Confirm that the GPIO pin in the script matches the pin selected in your wiring.
 - **Library installation fails:** Review the error output and ensure Raspberry Pi OS and Python are fully updated.
+
+
+
+This project is licensed under the [MIT License](LICENSE).
