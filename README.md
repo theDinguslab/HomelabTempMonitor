@@ -55,7 +55,7 @@ Connect the DHT11 according to the pin arrangement of your sensor:
 From the project directory, run:
 
 ```bash
-python3 "temp&humidity script.py"
+python3 "homelabtempmon.py"
 ```
 
 Press `Ctrl+C` to stop the program.
